@@ -10,17 +10,17 @@ Die Story wird laufen erweitert und zusammen entwickelt
 ## Code und Frameworks
 
 ## Gedanken
-
+- Nachrichten von A nach B
 - Forschung: ohne komplexe Skilltrees, sondern Grundlagenforschungen
   - Spionage, Angriffe
   - Gegen regelmäßig unregelmäßige Naturkatastrophen
-
 - Himbeergeist für Verstärkung der Truppen
-
 - Winter und Sommer im Wechsel
-
 - Allianz / Clan
   - Verbündete auch ohne Clan
   - Art von Ehrenindex (gegen 31er), Angriffsbonus bei langen Bündnisse
   - Clanforum (nur Forum -> Beitrag -> Kommentar)
-
+  - Mitgliederliste mit Koordinaten
+  - Clanübersicht mit Bewerbung etc.
+- Direktnachrichten an Verbündete, Fremde über all chat / forum
+- Kommunikation durch Kurier?
