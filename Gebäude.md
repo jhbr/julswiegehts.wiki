@@ -7,15 +7,40 @@ Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 ## early game:
 - Ausschlachter - sammelt Stahl aus Schiffswracks und Industrieruinen 
 
-- Kunststoffsammler - sammelt Kunststoffe
+- Gerümpelsammler 
 
-- kleine Werft - für kleiner schiffe, z.b. Kurier ....
+- Barrieren/Ufer Befestigung 
 
-müssen Rohstoffe aufbereitet werden?
+- Geschützstellung 
 
-brauchen wir Wohnhäuser und Nahrung?
+- Windrad 
 
+- kleine Werft - für kleinere schiffe, z.b. Kurier, Erkundung 
 
 # mid game:
-- Forschungseinrichtung
+- Forschungseinrichtung  
 
+- Bunkeranlagen 
+
+- Artilleriegeschütze 
+
+- Werft erweitern 
+
+- Öl Plattformen 
+
+- Raffinerie 
+
+- Kraftwerk 
+
+# end game:
+
+
+- Lufthafen (Ballons?) 
+
+- Montagehalle – luftfahrzeugs ? 
+
+- Reaktoren 
+
+- teslapuls 
+
+- railgun
