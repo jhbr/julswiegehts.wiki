@@ -25,11 +25,14 @@ Die Story wird laufen erweitert und zusammen entwickelt
 - Direktnachrichten an Verbündete, Fremde über all chat / forum
 - Kommunikation durch Kurier?
 
-## Rohstoffe
+## Rohstoffe:
 <https://github.com/jhbr/julswiegehts/wiki/Rohstoffe>
 
-## Gebäude
+## Gebäude:
 <https://github.com/jhbr/julswiegehts/wiki/Geb%C3%A4ude>
+
+## Schiffe:
+<https://github.com/jhbr/julswiegehts/wiki/Schiffe>
 
 ## Bilder
 <https://github.com/jhbr/julswiegehts/wiki/Bilder>
