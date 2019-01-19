@@ -24,3 +24,6 @@ Die Story wird laufen erweitert und zusammen entwickelt
   - Clanübersicht mit Bewerbung etc.
 - Direktnachrichten an Verbündete, Fremde über all chat / forum
 - Kommunikation durch Kurier?
+
+## Rohstoffe
+<https://github.com/jhbr/julswiegehts/wiki/Rohstoffe>
