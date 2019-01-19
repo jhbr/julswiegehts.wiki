@@ -1,3 +1,3 @@
 # Storyübersicht
 
-Eis oder Wasser?
+Familienclans ziehen auf verdreckter Wasserwelt umher, finden ne Insel, bauen Base aus altem Schiffsstahl, Müll usw. ...
