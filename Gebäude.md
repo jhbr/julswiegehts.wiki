@@ -5,6 +5,8 @@ Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 - Hauptgebäude - stufe gibt max-stufe der anderen Gebäude vor
 
 ## early game:
+- Hafen/Liegeplätze
+
 - Ausschlachter - sammelt Stahl aus Schiffswracks und Industrieruinen 
 
 - Gerümpelsammler 
