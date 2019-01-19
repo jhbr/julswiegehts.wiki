@@ -17,13 +17,14 @@ Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 
 - kleine Werft - für kleinere schiffe, z.b. Kurier, Erkundung 
 
+- Forschungseinrichtung 
+
 - Öl Plattformen 
 
 - Raffinerie 
 
 # mid game:
-- Forschungseinrichtung  
-
+ 
 - Bunkeranlagen 
 
 - Artilleriegeschütze 
