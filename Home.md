@@ -28,5 +28,8 @@ Die Story wird laufen erweitert und zusammen entwickelt
 ## Rohstoffe
 <https://github.com/jhbr/julswiegehts/wiki/Rohstoffe>
 
+## Gebäude
+<https://github.com/jhbr/julswiegehts/wiki/Geb%C3%A4ude>
+
 ## Bilder
 <https://github.com/jhbr/julswiegehts/wiki/Bilder>
