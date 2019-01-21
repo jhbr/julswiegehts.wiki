@@ -1,11 +1,11 @@
 # Rohstoffe:
 
 ## Grundbaustoffe:
--Stahl (abbauen)
+- Stahl (abbauen/ausschlachten)
 
--Kunststoffe (finden, sammeln ?)
+- Kunststoffe (sammeln, produzieren?)
 
 ## weitere Ressourcen:
--später: Öl (Kunststoffe produzieren, Schiffe antreiben, Energie)
+- Öl (Kunststoffe produzieren, Energie)
 
--Energie (anfangs wind, dann Öl, später nucular(aus alten Flugzeugträgern/nucularuboote) )
+- Energie (anfangs wind, dann Öl, später nucular)
