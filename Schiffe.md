@@ -8,7 +8,7 @@ Kurier
 
 Kl. Transport 
 
-Zerstörer (++uboot, +Schlachtschiff) 
+Zerstörer (++uboot) 
 
  
 
