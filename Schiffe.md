@@ -20,7 +20,7 @@ Kreutzer
 
 Uboot (++schlachtschiff, +Super Dreadnought) 
 
-Schlachtschiff (+Kreutzer) 
+Schlachtschiff 
 
  
 
