@@ -39,12 +39,12 @@ Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 # end game:
 
 
-- Lufthafen (Ballons?) 
+- Lufthafen? (Ballons/Luftschiffe?) 
 
-- Montagehalle – luftfahrzeugs ? 
+- Montagehalle – für luftfahrzeugs ? 
 
 - NuCuLaR Reaktoren - energie
 
-- teslapuls? - heftiges verteidigungs dings?)
+- teslapuls? - heftiges verteidigungs dings?
 
-- railgun - def, für super dreadnought benötigt)
+- railgun - def, für super dreadnought benötigt
