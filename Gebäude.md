@@ -2,38 +2,39 @@
 
 Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 
-- Hauptgebäude - stufe gibt max-stufe der anderen Gebäude vor
+- Hafen (Port) - erstes Gebäude, gibt Liegeplätze für schiffe
+
+- Verwaltung (Ma­gis­t­rat, Rathaus, Verwaltungszentrum...  ?) - stufe gibt max-stufe der anderen Gebäude vor
 
 ## early game:
-- Hafen/Liegeplätze
 
 - Ausschlachter - sammelt Stahl aus Schiffswracks und Industrieruinen 
 
-- Gerümpelsammler 
+- Gerümpelklauber - sammelt shit
 
-- Barrieren/Ufer Befestigung 
+- Barrieren/Ufer Befestigung  - def
 
-- Geschützstellung 
+- Geschützstellung - def, nötig für zerstörer
 
-- Windrad 
+- Windrad / Windkraftwerk / Windpark / Windmühle 
 
 - kleine Werft - für kleinere schiffe, z.b. Kurier, Erkundung 
 
-- Forschungseinrichtung 
+- Forschungseinrichtung/Labor/Institut Versuchsanstalt, 
 
-- Öl Plattformen 
+- Öl Plattformen
 
-- Raffinerie 
+- Raffinerie - nötig?
 
 # mid game:
  
-- Bunkeranlagen 
+- Bunkeranlagen - def
 
-- Artilleriegeschütze 
+- Artilleriegeschütz - def und für schlachtschiffe
 
 - Werft erweitern 
 
-- Kraftwerk 
+- Kraftwerk - öl zu energie
 
 # end game:
 
@@ -42,8 +43,8 @@ Für den Gebäude bau werden Rohstoffe und Zeit benötigt.
 
 - Montagehalle – luftfahrzeugs ? 
 
-- Reaktoren 
+- NuCuLaR Reaktoren - energie
 
-- teslapuls 
+- teslapuls? - heftiges verteidigungs dings?)
 
-- railgun
+- railgun - def, für super dreadnought benötigt)
